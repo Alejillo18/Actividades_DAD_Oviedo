@@ -81,3 +81,11 @@ docker run -d --name wordpress --link wordpress-db:mysql --mount type=bind,sourc
 <br>
 <img width="max" height="max" alt="image" src="https://github.com/user-attachments/assets/4f1587b8-1af1-4a7f-b383-a282f8fcec4e" />
 <br><br><br>
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+## Ejemplo 03:
+_¿que inconvenientes trae correr scripts de S.O?_
+
+_Primero que el script simplemente puede fallar , en el mejor de los casos, y en el peor se puede romper algo. La portabilidad es un problema importante ya que cada S.O tiene su sintaxis correspondiente en lo que a terminal se refiere, sistema de archivos, variables de entorno, permisos y seguridad. aunque tambien existen herramientas que nos permiten correr scripts de linux en Windows y viceversa._
